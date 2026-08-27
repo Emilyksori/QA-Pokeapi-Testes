@@ -1,0 +1,27 @@
+{
+  "name": "qa-pokeapi-testes",
+  "version": "1.0.0",
+  "description": "QA PokéAPI é um projeto de **Quality Assurance** desenvolvido para praticar e demonstrar testes de API REST utilizando a [PokéAPI](https://pokeapi.co/).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Emilyksori/QA-Pokeapi-Testes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Emilyksori/QA-Pokeapi-Testes/issues"
+  },
+  "homepage": "https://github.com/Emilyksori/QA-Pokeapi-Testes#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.3.0"
+  }
+}
